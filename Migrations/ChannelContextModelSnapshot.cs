@@ -45,6 +45,9 @@ namespace TgChannelLib.Migrations
                     b.HasIndex("DirPath")
                         .IsUnique();
 
+                    b.HasIndex("TelegramId")
+                        .IsUnique();
+
                     b.ToTable("Item");
 
                     b.HasDiscriminator<string>("Discriminator").HasValue("Item");

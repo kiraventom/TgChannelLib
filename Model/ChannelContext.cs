@@ -32,5 +32,9 @@ public class ChannelContext : DbContext
         modelBuilder.Entity<Item>()
             .HasIndex(i => i.DirPath)
             .IsUnique();
+
+        modelBuilder.Entity<Item>()
+            .HasIndex(i => i.TelegramId)
+            .IsUnique();
     }
 }
