@@ -8,7 +8,7 @@ public class Post : Item
     public List<Comment> Comments { get; } = new();
 
     public override string BuildLink(IChannelInfo info) => 
-        info.ChannelTag is null 
+        string.IsNullOrEmpty(info.ChannelTag)
         ? $"https://t.me/c/{info.ChannelId}/{TelegramId}"
-        : $"https://t.me/{info.ChannelTag}/{TelegramId}";
+        : $"https://t.me/{info.ChannelTag[1..]}/{TelegramId}";
 }
