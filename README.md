@@ -1,1 +1,3 @@
-Библиотека для проектов [TgChannelSearch](https://github.com/kiraventom/TgChannelSearch) и [TgChannelRecognize](https://github.com/kiraventom/TgChannelRecognize)
+# TgChannelLib
+
+Supporting library for [TgChannelSearch](https://github.com/kiraventom/TgChannelSearch) and [TgChannelRecognize](https://github.com/kiraventom/TgChannelRecognize)
