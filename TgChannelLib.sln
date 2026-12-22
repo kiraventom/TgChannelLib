@@ -1,0 +1,27 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TgChannelLib", "TgChannelLib.csproj", "{625231BD-206B-4ACF-9CC7-DB49D1C55A20}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TgChannelLib.Tests", "TgChannelLib.Tests\TgChannelLib.Tests.csproj", "{E4641C4A-FBDD-44B8-BEF9-5F0C1AD79E7A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{625231BD-206B-4ACF-9CC7-DB49D1C55A20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{625231BD-206B-4ACF-9CC7-DB49D1C55A20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{625231BD-206B-4ACF-9CC7-DB49D1C55A20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{625231BD-206B-4ACF-9CC7-DB49D1C55A20}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E4641C4A-FBDD-44B8-BEF9-5F0C1AD79E7A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E4641C4A-FBDD-44B8-BEF9-5F0C1AD79E7A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E4641C4A-FBDD-44B8-BEF9-5F0C1AD79E7A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E4641C4A-FBDD-44B8-BEF9-5F0C1AD79E7A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

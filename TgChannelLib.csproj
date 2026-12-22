@@ -7,6 +7,14 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <!-- Тестовый проект лежит в подпапке со своим csproj; его исходники и bin/obj не должны
+         попадать в сборку библиотеки (у корневого csproj глоб по умолчанию — **/*.cs). -->
+    <Compile Remove="TgChannelLib.Tests/**" />
+    <EmbeddedResource Remove="TgChannelLib.Tests/**" />
+    <None Remove="TgChannelLib.Tests/**" />
+  </ItemGroup>
+
+  <ItemGroup>
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.2">
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       <PrivateAssets>all</PrivateAssets>
