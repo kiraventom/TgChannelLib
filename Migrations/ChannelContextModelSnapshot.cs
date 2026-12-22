@@ -17,6 +17,19 @@ namespace TgChannelLib.Migrations
 #pragma warning disable 612, 618
             modelBuilder.HasAnnotation("ProductVersion", "10.0.2");
 
+            modelBuilder.Entity("TgChannelLib.Model.ChannelMetadata", b =>
+                {
+                    b.Property<long>("ChannelId")
+                        .HasColumnType("INTEGER");
+
+                    b.Property<string>("Username")
+                        .HasColumnType("TEXT");
+
+                    b.HasKey("ChannelId");
+
+                    b.ToTable("ChannelMetadata");
+                });
+
             modelBuilder.Entity("TgChannelLib.Model.Item", b =>
                 {
                     b.Property<int>("ItemId")
