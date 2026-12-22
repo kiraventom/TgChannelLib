@@ -9,6 +9,7 @@ public class ChannelContext : DbContext
     public DbSet<Comment> Comments { get; set; }
     public DbSet<MetadataCache> Cache { get; set; }
     public DbSet<Recognition> Recognitions { get; set; }
+    public DbSet<ChannelMetadata> ChannelMetadata { get; set; }
 
     public ChannelContext(DbContextOptions<ChannelContext> options) : base(options)
     {
@@ -36,5 +37,9 @@ public class ChannelContext : DbContext
         modelBuilder.Entity<Item>()
             .HasIndex(i => i.TelegramId)
             .IsUnique();
+
+        modelBuilder.Entity<ChannelMetadata>()
+            .Property(m => m.ChannelId)
+            .ValueGeneratedNever();
     }
 }
